@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanStyle - E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+<nav>
+    <div class="nav-container">
+        <div class="logo">
+            <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="UrbanStyle Logo">
+            <h1>Gaetano's Collection</h1>
+        </div>
+        <div class="cart-icon qty">
+            <i class="fas fa-shopping-cart"></i>
+            <span>0</span>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <h2 class="store-title">Our Collection</h2>
+    
+    <div class="products-container">
+        <div class="card" data-price="25">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Premium Watch">
+                <div class="discount-badge">-20%</div>
+            </div>
+            <div class="product-info">
+                <h3>Premium Smart Watch</h3>
+                <p class="product-desc">Water resistant, heart rate monitor, GPS tracking</p>
+                <div class="price-container">
+                    <span class="price">$25</span>
+                    <span class="original-price">$31.25</span>
+                </div>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-price="45">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Wireless Headphones">
+                <div class="new-badge">NEW</div>
+            </div>
+            <div class="product-info">
+                <h3>Wireless Headphones</h3>
+                <p class="product-desc">Noise cancelling, 30hr battery life, premium sound</p>
+                <div class="price-container">
+                    <span class="price">$45</span>
+                </div>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-price="89">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Running Shoes">
+            </div>
+            <div class="product-info">
+                <h3>Premium Running Shoes</h3>
+                <p class="product-desc">Lightweight, breathable, perfect for athletes</p>
+                <div class="price-container">
+                    <span class="price">$89</span>
+                    <span class="original-price">$110</span>
+                </div>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-price="32">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Camera">
+            </div>
+            <div class="product-info">
+                <h3>Digital Camera</h3>
+                <p class="product-desc">24MP, 4K video, compact design</p>
+                <div class="price-container">
+                    <span class="price">$32</span>
+                </div>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-price="120">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Speaker">
+                <div class="sale-badge">SALE</div>
+            </div>
+            <div class="product-info">
+                <h3>Bluetooth Speaker</h3>
+                <p class="product-desc">360° sound, waterproof, 15hr battery</p>
+                <div class="price-container">
+                    <span class="price">$120</span>
+                    <span class="original-price">$150</span>
+                </div>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card" data-price="65">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Backpack">
+            </div>
+            <div class="product-info">
+                <h3>Travel Backpack</h3>
+                <p class="product-desc">Waterproof, laptop compartment, anti-theft</p>
+                <div class="price-container">
+                    <span class="price">$65</span>
+                </div>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script> 
+</body>
+</html>
